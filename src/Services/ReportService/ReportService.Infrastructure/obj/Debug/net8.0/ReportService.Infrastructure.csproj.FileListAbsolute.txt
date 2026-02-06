@@ -1,10 +1,14 @@
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/bin/Debug/net8.0/ReportService.Infrastructure.deps.json
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/bin/Debug/net8.0/ReportService.Infrastructure.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/bin/Debug/net8.0/ReportService.Infrastructure.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/bin/Debug/net8.0/ReportService.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/bin/Debug/net8.0/ReportService.Core.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportService.Infrastructure.csproj.AssemblyReference.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportService.Infrastructure.AssemblyInfoInputs.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportService.Infrastructure.AssemblyInfo.cs
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportService.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportSe.47690E55.Up2Date
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportService.Infrastructure.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/refint/ReportService.Infrastructure.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/obj/Debug/net8.0/ReportService.Infrastructure.pdb

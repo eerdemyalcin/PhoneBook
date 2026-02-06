@@ -17,6 +17,11 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="../../src/Services/ReportService/ReportService.Application/ReportService.Application.csproj" />
+    <ProjectReference Include="../../src/Services/ReportService/ReportService.Core/ReportService.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 

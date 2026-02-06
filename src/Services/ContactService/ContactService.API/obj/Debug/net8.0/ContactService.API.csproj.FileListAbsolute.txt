@@ -10,6 +10,12 @@
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/ContactService.Application.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/ContactService.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/ContactService.Infrastructure.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/ContactService.Application.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/ContactService.Infrastructure.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/bin/Debug/net8.0/ContactService.Core.pdb
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/obj/Debug/net8.0/ContactService.API.csproj.AssemblyReference.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/obj/Debug/net8.0/ContactService.API.GeneratedMSBuildEditorConfig.editorconfig
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/obj/Debug/net8.0/ContactService.API.AssemblyInfoInputs.cache

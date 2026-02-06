@@ -10,6 +10,12 @@
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/ReportService.Application.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/ReportService.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/ReportService.Infrastructure.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/ReportService.Application.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/ReportService.Infrastructure.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/bin/Debug/net8.0/ReportService.Core.pdb
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/obj/Debug/net8.0/ReportService.API.csproj.AssemblyReference.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/obj/Debug/net8.0/ReportService.API.GeneratedMSBuildEditorConfig.editorconfig
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.API/obj/Debug/net8.0/ReportService.API.AssemblyInfoInputs.cache

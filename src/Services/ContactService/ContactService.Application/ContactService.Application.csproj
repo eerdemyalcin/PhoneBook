@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="../ContactService.Core/ContactService.Core.csproj" />
+  </ItemGroup>
+
 </Project>

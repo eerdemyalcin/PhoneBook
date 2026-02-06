@@ -17,6 +17,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="../../src/Services/ContactService/ContactService.Application/ContactService.Application.csproj" />
+    <ProjectReference Include="../../src/Services/ContactService/ContactService.Core/ContactService.Core.csproj" />
+    <ProjectReference Include="../../src/Services/ContactService/ContactService.Infrastructure/ContactService.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 

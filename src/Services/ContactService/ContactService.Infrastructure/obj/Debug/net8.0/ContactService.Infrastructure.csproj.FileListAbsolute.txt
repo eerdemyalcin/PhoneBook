@@ -1,10 +1,14 @@
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/bin/Debug/net8.0/ContactService.Infrastructure.deps.json
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/bin/Debug/net8.0/ContactService.Infrastructure.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/bin/Debug/net8.0/ContactService.Infrastructure.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/bin/Debug/net8.0/ContactService.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/bin/Debug/net8.0/ContactService.Core.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.csproj.AssemblyReference.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.AssemblyInfoInputs.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.AssemblyInfo.cs
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.csproj.CoreCompileInputs.cache
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactS.CD979809.Up2Date
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/refint/ContactService.Infrastructure.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.pdb

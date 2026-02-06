@@ -9,6 +9,8 @@
       "ReportService.UnitTests/1.0.0": {
         "dependencies": {
           "Microsoft.NET.Test.Sdk": "17.8.0",
+          "ReportService.Application": "1.0.0",
+          "ReportService.Core": "1.0.0",
           "coverlet.collector": "6.0.0",
           "xunit": "2.5.3",
           "xunit.runner.visualstudio": "2.5.3"
@@ -1019,7 +1021,26 @@
           }
         }
       },
-      "xunit.runner.visualstudio/2.5.3": {}
+      "xunit.runner.visualstudio/2.5.3": {},
+      "ReportService.Application/1.0.0": {
+        "dependencies": {
+          "ReportService.Core": "1.0.0"
+        },
+        "runtime": {
+          "ReportService.Application.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "ReportService.Core/1.0.0": {
+        "runtime": {
+          "ReportService.Core.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
     }
   },
   "libraries": {
@@ -1650,6 +1671,16 @@
       "sha512": "sha512-HFFL6O+QLEOfs555SqHii48ovVa4CqGYanY+B32BjLpPptdE+wEJmCFNXlLHdEOD5LYeayb9EroaUpydGpcybg==",
       "path": "xunit.runner.visualstudio/2.5.3",
       "hashPath": "xunit.runner.visualstudio.2.5.3.nupkg.sha512"
+    },
+    "ReportService.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ReportService.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   }
 }

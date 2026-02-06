@@ -107,6 +107,42 @@
         "frameworkReferences": [
           "Microsoft.AspNetCore.App"
         ]
+      },
+      "ReportService.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "ReportService.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ReportService.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ReportService.Application.dll": {}
+        }
+      },
+      "ReportService.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/ReportService.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ReportService.Core.dll": {}
+        }
+      },
+      "ReportService.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "ReportService.Core": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ReportService.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ReportService.Infrastructure.dll": {}
+        }
       }
     }
   },
@@ -473,11 +509,28 @@
         "swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512",
         "swashbuckle.aspnetcore.swaggerui.nuspec"
       ]
+    },
+    "ReportService.Application/1.0.0": {
+      "type": "project",
+      "path": "../ReportService.Application/ReportService.Application.csproj",
+      "msbuildProject": "../ReportService.Application/ReportService.Application.csproj"
+    },
+    "ReportService.Core/1.0.0": {
+      "type": "project",
+      "path": "../ReportService.Core/ReportService.Core.csproj",
+      "msbuildProject": "../ReportService.Core/ReportService.Core.csproj"
+    },
+    "ReportService.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../ReportService.Infrastructure/ReportService.Infrastructure.csproj",
+      "msbuildProject": "../ReportService.Infrastructure/ReportService.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net8.0": [
       "Microsoft.AspNetCore.OpenApi >= 8.0.15",
+      "ReportService.Application >= 1.0.0",
+      "ReportService.Infrastructure >= 1.0.0",
       "Swashbuckle.AspNetCore >= 6.6.2"
     ]
   },
@@ -508,7 +561,14 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Application/ReportService.Application.csproj": {
+              "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Application/ReportService.Application.csproj"
+            },
+            "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/ReportService.Infrastructure.csproj": {
+              "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/ReportService.Infrastructure.csproj"
+            }
+          }
         }
       },
       "warningProperties": {
