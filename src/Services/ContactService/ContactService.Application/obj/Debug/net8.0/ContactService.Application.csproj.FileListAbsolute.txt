@@ -1,0 +1,11 @@
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/bin/Debug/net8.0/ContactService.Application.deps.json
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/bin/Debug/net8.0/ContactService.Application.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/bin/Debug/net8.0/ContactService.Application.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/ContactService.Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/ContactService.Application.AssemblyInfoInputs.cache
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/ContactService.Application.AssemblyInfo.cs
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/ContactService.Application.csproj.CoreCompileInputs.cache
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/ContactService.Application.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/refint/ContactService.Application.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/ContactService.Application.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Application/obj/Debug/net8.0/ref/ContactService.Application.dll
