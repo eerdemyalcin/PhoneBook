@@ -103,3 +103,17 @@
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/obj/Debug/net8.0/ContactService.UnitTests.pdb
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/obj/Debug/net8.0/ContactService.UnitTests.genruntimeconfig.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/obj/Debug/net8.0/ref/ContactService.UnitTests.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.EntityFrameworkCore.Relational.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.Caching.Abstractions.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.Caching.Memory.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.Configuration.Abstractions.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.Logging.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.Logging.Abstractions.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.Options.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Microsoft.Extensions.Primitives.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Npgsql.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Npgsql.EntityFrameworkCore.PostgreSQL.dll

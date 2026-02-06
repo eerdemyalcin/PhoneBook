@@ -13,3 +13,5 @@
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/refint/ContactService.Infrastructure.dll
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.pdb
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ref/ContactService.Infrastructure.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/bin/Debug/net8.0/ContactService.Infrastructure.runtimeconfig.json
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.Infrastructure/obj/Debug/net8.0/ContactService.Infrastructure.genruntimeconfig.cache
