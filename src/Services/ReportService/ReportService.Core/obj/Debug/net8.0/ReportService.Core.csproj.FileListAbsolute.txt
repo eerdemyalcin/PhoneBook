@@ -1,0 +1,11 @@
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/bin/Debug/net8.0/ReportService.Core.deps.json
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/bin/Debug/net8.0/ReportService.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/bin/Debug/net8.0/ReportService.Core.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/ReportService.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/ReportService.Core.AssemblyInfoInputs.cache
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/ReportService.Core.AssemblyInfo.cs
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/ReportService.Core.csproj.CoreCompileInputs.cache
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/ReportService.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/refint/ReportService.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/ReportService.Core.pdb
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/obj/Debug/net8.0/ref/ReportService.Core.dll
