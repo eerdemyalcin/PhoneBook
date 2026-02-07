@@ -10,6 +10,7 @@
         "dependencies": {
           "Microsoft.AspNetCore.OpenApi": "8.0.15",
           "ReportService.Application": "1.0.0",
+          "ReportService.Core": "1.0.0",
           "ReportService.Infrastructure": "1.0.0",
           "Swashbuckle.AspNetCore": "6.6.2"
         },

@@ -530,6 +530,7 @@
     "net8.0": [
       "Microsoft.AspNetCore.OpenApi >= 8.0.15",
       "ReportService.Application >= 1.0.0",
+      "ReportService.Core >= 1.0.0",
       "ReportService.Infrastructure >= 1.0.0",
       "Swashbuckle.AspNetCore >= 6.6.2"
     ]
@@ -564,6 +565,9 @@
           "projectReferences": {
             "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Application/ReportService.Application.csproj": {
               "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Application/ReportService.Application.csproj"
+            },
+            "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/ReportService.Core.csproj": {
+              "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/ReportService.Core.csproj"
             },
             "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/ReportService.Infrastructure.csproj": {
               "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/ReportService.Infrastructure.csproj"

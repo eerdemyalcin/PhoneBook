@@ -32,6 +32,9 @@
               "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Application/ReportService.Application.csproj": {
                 "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Application/ReportService.Application.csproj"
               },
+              "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/ReportService.Core.csproj": {
+                "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Core/ReportService.Core.csproj"
+              },
               "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/ReportService.Infrastructure.csproj": {
                 "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ReportService/ReportService.Infrastructure/ReportService.Infrastructure.csproj"
               }

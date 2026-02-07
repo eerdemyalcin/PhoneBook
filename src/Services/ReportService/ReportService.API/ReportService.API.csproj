@@ -13,7 +13,12 @@
 
   <ItemGroup>
     <ProjectReference Include="../ReportService.Application/ReportService.Application.csproj" />
+    <ProjectReference Include="../ReportService.Core/ReportService.Core.csproj" />
     <ProjectReference Include="../ReportService.Infrastructure/ReportService.Infrastructure.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Controllers/" />
   </ItemGroup>
 
 </Project>
