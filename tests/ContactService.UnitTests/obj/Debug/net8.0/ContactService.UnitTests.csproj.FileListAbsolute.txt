@@ -117,3 +117,10 @@
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/obj/Debug/net8.0/ContactService.UnitTests.pdb
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/obj/Debug/net8.0/ContactService.UnitTests.genruntimeconfig.cache
 /Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/obj/Debug/net8.0/ref/ContactService.UnitTests.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Castle.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/FluentAssertions.Core.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/FluentAssertions.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/Moq.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/System.Diagnostics.EventLog.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.Messages.dll
+/Users/erdemyalcin/Code/csharp/PhoneBookApp/tests/ContactService.UnitTests/bin/Debug/net8.0/runtimes/win/lib/net6.0/System.Diagnostics.EventLog.dll

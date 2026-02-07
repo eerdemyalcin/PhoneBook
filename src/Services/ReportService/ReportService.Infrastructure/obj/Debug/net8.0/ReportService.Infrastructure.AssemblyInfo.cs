@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ReportService.Infrastructure")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a10fc3aa92063b444bdf82b5e904a32a075eed51")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ea46c8f7346963738e6d6e5d31c63d41906b478e")]
 [assembly: System.Reflection.AssemblyProductAttribute("ReportService.Infrastructure")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ReportService.Infrastructure")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

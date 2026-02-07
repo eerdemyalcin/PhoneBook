@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/contactService/ContactService.API/ContactService.API.csproj": {}
+    "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/ContactService.API.csproj": {}
   },
   "projects": {
-    "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/contactService/ContactService.API/ContactService.API.csproj": {
+    "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/ContactService.API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/contactService/ContactService.API/ContactService.API.csproj",
+        "projectUniqueName": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/ContactService.API.csproj",
         "projectName": "ContactService.API",
-        "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/contactService/ContactService.API/ContactService.API.csproj",
+        "projectPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/ContactService.API.csproj",
         "packagesPath": "/Users/erdemyalcin/.nuget/packages/",
-        "outputPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/contactService/ContactService.API/obj/",
+        "outputPath": "/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/Services/ContactService/ContactService.API/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/Users/erdemyalcin/.nuget/NuGet/NuGet.Config"
