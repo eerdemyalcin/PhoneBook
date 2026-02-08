@@ -1,10 +1,76 @@
 ﻿@page
 @model IndexModel
 @{
-    ViewData["Title"] = "Home page";
+    ViewData["Title"] = "Phone Book";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="container">
+    <h1 class="mb-4">Phone Book</h1>
+
+    <!-- Add Contact Form -->
+    <div class="card mb-4">
+        <div class="card-header">
+            <h5>Add New Contact</h5>
+        </div>
+        <div class="card-body">
+            <form method="post" asp-page-handler="Create">
+                <div class="row">
+                    <div class="col-md-3">
+                        <input type="text" class="form-control" asp-for="NewContact.Name" placeholder="Name" required />
+                    </div>
+                    <div class="col-md-3">
+                        <input type="text" class="form-control" asp-for="NewContact.Surname" placeholder="Surname" required />
+                    </div>
+                    <div class="col-md-3">
+                        <input type="text" class="form-control" asp-for="NewContact.Company" placeholder="Company" />
+                    </div>
+                    <div class="col-md-3">
+                        <button type="submit" class="btn btn-primary">Add Contact</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Contacts List -->
+    <div class="card">
+        <div class="card-header">
+            <h5>Contacts</h5>
+        </div>
+        <div class="card-body">
+            @if (Model.Contacts.Any())
+            {
+                <table class="table table-striped">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Surname</th>
+                            <th>Company</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var contact in Model.Contacts)
+                        {
+                            <tr>
+                                <td>@contact.Name</td>
+                                <td>@contact.Surname</td>
+                                <td>@contact.Company</td>
+                                <td>
+                                    <a asp-page="/Details" asp-route-id="@contact.Id" class="btn btn-sm btn-info">Details</a>
+                                    <form method="post" asp-page-handler="Delete" asp-route-id="@contact.Id" style="display:inline;">
+                                        <button type="submit" class="btn btn-sm btn-danger" onclick="return confirm('Are you sure?')">Delete</button>
+                                    </form>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <p class="text-muted">No contacts found. Add one above!</p>
+            }
+        </div>
+    </div>
 </div>

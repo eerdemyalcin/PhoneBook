@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PhoneBook.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+35ffb5971d77675f5cfd8782a4e1c3ff61fe5c86")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f6c96082121d94712ebf3328dcbc02a29007d9a0")]
 [assembly: System.Reflection.AssemblyProductAttribute("PhoneBook.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PhoneBook.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
