@@ -7,11 +7,13 @@ namespace PhoneBook.Web.Pages;
 
 public class IndexModel : PageModel
 {
-    private readonly ContactApiService _contactService;
+     private readonly ContactApiService _contactService;
+    private readonly ReportApiService _reportService;
 
-    public IndexModel(ContactApiService contactService)
+    public IndexModel(ContactApiService contactService, ReportApiService reportService)
     {
         _contactService = contactService;
+        _reportService = reportService;
     }
 
     public List<ContactViewModel> Contacts { get; set; } = new();
@@ -21,7 +23,7 @@ public class IndexModel : PageModel
 
     public async Task OnGetAsync()
     {
-        Contacts = await _contactService.GetAllContactsAsync();
+        Contacts = await _reportService.GetAllContactsAsync();
     }
 
     public async Task<IActionResult> OnPostCreateAsync()

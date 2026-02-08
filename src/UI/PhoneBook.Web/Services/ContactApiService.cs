@@ -12,16 +12,7 @@ public class ContactApiService
         _httpClient = httpClient;
     }
 
-    public async Task<List<ContactViewModel>> GetAllContactsAsync()
-    {
-        var result = await _httpClient.GetFromJsonAsync<List<ContactViewModel>>("api/contacts");
-        return result ?? new List<ContactViewModel>();
-    }
-
-    public async Task<ContactViewModel?> GetContactDetailAsync(Guid id)
-    {
-        return await _httpClient.GetFromJsonAsync<ContactViewModel>($"api/contacts/{id}/detail");
-    }
+   
 
     public async Task<ContactViewModel?> CreateContactAsync(ContactViewModel model)
     {

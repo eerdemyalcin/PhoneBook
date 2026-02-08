@@ -8,10 +8,12 @@ namespace PhoneBook.Web.Pages
     public class DetailsModel : PageModel
     {
         private readonly ContactApiService _contactService;
+        private readonly ReportApiService _reportService;
 
-        public DetailsModel(ContactApiService contactService)
+        public DetailsModel(ContactApiService contactService, ReportApiService reportService)
         {
             _contactService = contactService;
+            _reportService = reportService;
         }
 
         public ContactViewModel? Contact { get; set; }
@@ -21,7 +23,7 @@ namespace PhoneBook.Web.Pages
 
         public async Task<IActionResult> OnGetAsync(Guid id)
         {
-            Contact = await _contactService.GetContactDetailAsync(id);
+            Contact = await _reportService.GetContactDetailAsync(id);
             if (Contact == null)
                 return NotFound();
             return Page();
