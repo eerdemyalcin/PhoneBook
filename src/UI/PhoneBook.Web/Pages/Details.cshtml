@@ -1,0 +1,77 @@
+﻿@page "{id:guid}"
+@model DetailsModel
+@{
+    ViewData["Title"] = "Contact Details";
+}
+
+<div class="container">
+    <a asp-page="/Index" class="btn btn-secondary mb-3">Back to List</a>
+
+    @if (Model.Contact != null)
+    {
+        <div class="card mb-4">
+            <div class="card-header">
+                <h3>@Model.Contact.Name @Model.Contact.Surname</h3>
+            </div>
+            <div class="card-body">
+                <p><strong>Company:</strong> @(Model.Contact.Company ?? "N/A")</p>
+                <p><strong>Created:</strong> @Model.Contact.CreatedAt.ToString("yyyy-MM-dd")</p>
+            </div>
+        </div>
+
+        <div class="card mb-4">
+            <div class="card-header">Add Contact Info</div>
+            <div class="card-body">
+                <form method="post" asp-page-handler="AddInfo" asp-route-id="@Model.Contact.Id">
+                    <div class="row">
+                        <div class="col-md-4">
+                            <select class="form-control" asp-for="NewInfo.InfoType">
+                                <option value="1">Phone</option>
+                                <option value="2">Email</option>
+                                <option value="3">Location</option>
+                            </select>
+                        </div>
+                        <div class="col-md-5">
+                            <input type="text" class="form-control" asp-for="NewInfo.InfoContent" placeholder="Value" required />
+                        </div>
+                        <div class="col-md-3">
+                            <button type="submit" class="btn btn-success">Add</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">Contact Information</div>
+            <div class="card-body">
+                @if (Model.Contact.ContactInformation.Any())
+                {
+                    <table class="table">
+                        <thead>
+                            <tr><th>Type</th><th>Value</th><th></th></tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var info in Model.Contact.ContactInformation)
+                            {
+                                <tr>
+                                    <td>@(info.InfoType == 1 ? "Phone" : info.InfoType == 2 ? "Email" : "Location")</td>
+                                    <td>@info.InfoContent</td>
+                                    <td>
+                                        <form method="post" asp-page-handler="DeleteInfo" asp-route-id="@Model.Contact.Id" asp-route-infoId="@info.Id" style="display:inline;">
+                                            <button type="submit" class="btn btn-sm btn-danger">Delete</button>
+                                        </form>
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                }
+                else
+                {
+                    <p>No info yet.</p>
+                }
+            </div>
+        </div>
+    }
+</div>

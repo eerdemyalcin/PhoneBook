@@ -18,16 +18,16 @@ build_property.GenerateRazorMetadataSourceChecksumAttributes =
 build_property.MSBuildProjectDirectory = /Users/erdemyalcin/Code/csharp/PhoneBookApp/src/UI/PhoneBook.Web
 build_property._RazorSourceGeneratorDebug = 
 
+[/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/UI/PhoneBook.Web/Pages/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
 [/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/UI/PhoneBook.Web/Pages/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvRXJyb3IuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/UI/PhoneBook.Web/Pages/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = UGFnZXMvSW5kZXguY3NodG1s
-build_metadata.AdditionalFiles.CssScope = 
-
-[/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/UI/PhoneBook.Web/Pages/Privacy.cshtml]
-build_metadata.AdditionalFiles.TargetPath = UGFnZXMvUHJpdmFjeS5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
 [/Users/erdemyalcin/Code/csharp/PhoneBookApp/src/UI/PhoneBook.Web/Pages/Shared/_ValidationScriptsPartial.cshtml]
